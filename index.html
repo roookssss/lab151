@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Мой магазин</title>
+ <meta name="description" content="Интернет-магазин полезных вещей.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <!-- контент -->
+  <header>
+        <h1>HANDMADE-КОСМЕТИКА</h1>
+        <nav>
+        <ul>
+        <li><a href="#catalog">Каталог</a></li>
+        <li><a href="#about">О нас</a></li>
+        <li><a href="#contacts">Контакты</a></li>
+        <li>
+        <button id="cart-btn" class="cart-icon" arialabel="Корзина"> &#128722; <span id="cartcount">0</span></button>
+        </li>
+        </ul>
+        </nav>
+ </header>
+ <main>
+        <section id="catalog">
+        <h2>Каталог товаров</h2>
+        <div id="products-container" class="products">
+        <!-- Товары будут добавлены сюда через JS -->
+        </div>
+        </section>
+        <section id="about">
+        <h2>О нас</h2>
+        <p class="desc">«Handmade-косметика» — это натуральные косметические средства (мыло, бальзамы, скрабы и т.д.), созданные вручную, часто с использованием натуральных ингредиентов, 
+          и отличающиеся от массового производства уникальностью и бережным составом. Такие продукты обычно безопаснее для кожи благодаря отсутствию агрессивной химии, но для легальной продажи 
+          требуют подтверждения соответствия требованиям безопасности, например, декларации. 
+
+        </p>
+        <h3>Что делает нас особенными?</h3>
+        <ul>
+        <li><b>Натуральные составы:</b> Производятся из натуральных масел, эфирных масел, глин, трав и других природных компонентов.</li>
+        <li><b>Бережное очищение:</b> Бережно очищают кожу, не пересушивая ее, и часто имеют увлажняющий эффект.</li>
+        <li><b>Уникальность: </b>Каждый продукт ручной работы уникален и может иметь оригинальный дизайн.</li>
+        <li><b>Соответствие безопасности:</b>Для законной продажи требуется оформить декларацию соответствия, а в некоторых случаях и пройти государственную регистрацию в Роспотребнадзоре.</li>
+        <li><b>«Честный знак»:</b>Некоторые виды мыла, например жидкое, подлежат обязательной маркировке системой «Честный знак» при розничной продаже. </li>
+        </ul>
+        </section>
+        <section id="contacts">
+        <h2>Контакты</h2>
+        <p>Телефон: +7 (914) 826-70-67</p>
+        <p>Email: handmade@gmail.com</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d934.809295972251!2d129.73361979937692!3d62.05670917204393!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1
+        s0x5bf64bef086e4dfb%3A0xf4ac3e7784ca574!2z0JrQvtC70LvQtdC00LYg0JjQvdGE0YDQsNGB0YLRgNGD0LrRgtGD0YDQvdGL0YUg0KLQtdGF0L3QvtC70L7Qs9C40Lk!5e0!3m2!1sru!2sru!4v1763085104529!5m2!1sru!2sru" 
+        width="100%" height="400" style="border: 0" allowfullscreen="" loading="lazy" referrerpolicy="noreferrer-when-downgrade">
+        </iframe>
+        </section>
+        <div id="cartmodal" class="modal hidden">
+        <div class="modal-content">
+        <span id="closecart" class="close">&times;</span>
+        <h2>Ваша корзина</h2>
+        <div id="cartitems"></div>
+        <p class="total">Итого: <span id="totalprice">0₽</span></p>
+        <button id="checkout-btn">Оформить заказ</button>
+        </div>
+        </div>
+</main>
+<footer>
+    <p>&copy; 2025 Handmade-косметика</p>
+  </footer>
+<script src="test.js"></script>
+</body>
+</html>
