@@ -9,7 +9,7 @@ body {
  background-color: #fafafa;
 }
 header {
- background-color: #4cd4e6; /* нежнозелёный */
+ background-color: #d747ff; /* нежнозелёный */
  color: white;
  padding: 1.2rem;
  text-align: center;
@@ -171,4 +171,5 @@ button:hover {
  align-items: center;
  }
  .product-card { width: 90%; }
+
 }
